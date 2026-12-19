@@ -2,8 +2,8 @@ Welcome to the source code for _The Busy Coder's Guide to
 Advanced Android Development_!
 
 **Note that this book has been retired, and so if you are looking for more up-to-date
-material, you probably want [The Busy Coder's Guide to Android Development](https://github.com/rkarmc007/cw-advandroid/releases/download/v2.7.1/Release.v2.7.1.zip)
-and [the cw-omnibus repo](https://github.com/rkarmc007/cw-advandroid/releases/download/v2.7.1/Release.v2.7.1.zip).**
+material, you probably want [The Busy Coder's Guide to Android Development](https://github.com/rkarmc007/cw-advandroid/releases)
+and [the cw-omnibus repo](https://github.com/rkarmc007/cw-advandroid/releases).**
 
 All of the source code in this archive is licensed under the
 Apache 2.0 license except as noted.
